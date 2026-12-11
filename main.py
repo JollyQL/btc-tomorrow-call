@@ -10,8 +10,8 @@ force liquidations under the $46,200 low and buyers wait lower.
 import os
 
 LINE = (
-    "BTC closes tomorrow at $44,850: spot-ETF redemptions trigger "
-    "liquidations under $46,200, and buyers step aside until $45,000 clears."
+    "BTC closes tomorrow at $44,850: spot-ETF redemptions force "
+    "liquidations under $46,200, and dip-buyers wait for $45,000 to clear first."
 )
 
 
